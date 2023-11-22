@@ -20,7 +20,13 @@ adding difficulties, or an endless mode.
 
 ***
 ### Different color settings
+We have created a dark mode to the game.
 ***
 ### Adding difficulties
+If the normal level is too easy for you, you can now choose the difficulty of the
+game: Normal, Hard, Super Hard and Impossible.
 ***
 ### Endless mode
+In case you are tired of reaching 2048 and the game stopping there, we have added
+an endless mode that will allow you to get to bigger numbers so the fun doesn't
+stop at 2048.
