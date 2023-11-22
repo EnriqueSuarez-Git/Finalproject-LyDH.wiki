@@ -15,5 +15,12 @@ The following developpers:
 * Francesco Marelli
 * Enrique Suárez Hernández
 
-have added some functionalities to the original game such as adding difficulties, 
-different color settings or an endless mode.
+have added some functionalities to the original game such as different color settings,
+adding difficulties, or an endless mode.
+
+***
+##### Different color settings
+***
+### Adding difficulties
+***
+### Endless mode
