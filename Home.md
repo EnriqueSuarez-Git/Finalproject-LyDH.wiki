@@ -19,7 +19,7 @@ have added some functionalities to the original game such as different color set
 adding difficulties, or an endless mode.
 
 ***
-##### Different color settings
+### Different color settings
 ***
 ### Adding difficulties
 ***
