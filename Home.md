@@ -19,6 +19,9 @@ have added some functionalities to the original game such as different color set
 adding difficulties, or an endless mode.
 
 ***
+### Leaderboard
+We have created a leaderboard option that displays the score and players' names. You can also exit the game without entering a name by registering as "anonymous".
+***
 ### Different color settings
 We have created a dark mode to the game.
 ***
